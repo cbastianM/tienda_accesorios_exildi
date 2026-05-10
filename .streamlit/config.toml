@@ -1,0 +1,7 @@
+[theme]
+base = "dark"
+primaryColor = "#9B5D6D"        # Borgoña/rosa viejo
+secondaryBackgroundColor = "#2B1F24"  # Gris púrpura oscuro
+backgroundColor = "#151214"     # Negro azulado
+textColor = "#F0E6E8"           # Blanco rosado
+font = "sans serif"
